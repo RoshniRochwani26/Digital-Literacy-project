@@ -1,0 +1,9 @@
+Case Study: Phishing Attack
+
+Phishing is a type of cybercrime in which attackers try to trick people into revealing sensitive information such as passwords, banking details, or OTPs by pretending to be a trusted organization. It usually happens through emails, text messages, or fake websites that look similar to legitimate ones.
+
+A typical phishing attack happens in several steps. First, the attacker sends a message that appears to come from a trusted source such as a bank, online payment service, or well-known company. The message usually creates urgency, for example claiming that the user’s account will be blocked unless they verify their details immediately. Second, the message contains a link that redirects the victim to a fake website designed to look identical to the official one. Third, the victim enters their login credentials or banking information on the fake page. Finally, the attacker collects this information and uses it to access the victim’s real account or perform fraudulent transactions.
+
+Phishing attacks often target people who frequently use online banking, digital payment platforms, or email services. Students, employees, and elderly users are common targets because attackers assume they may not carefully verify suspicious messages.
+
+The consequences of phishing can be serious. Victims may lose money, have their personal data stolen, or experience identity theft. In some cases, attackers may also gain access to multiple accounts if the same password is used elsewhere.
